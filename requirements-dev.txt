@@ -1,0 +1,8 @@
+pytest==7.4.0
+pytest-cov==4.1.0
+pre-commit==3.4.0
+pip-audit==2.2.0
+ruff==0.0.0  # ruff version that matches the pre-commit hook if needed
+trivy==0.46.2
+detect-secrets==1.5.0
+kubeconform==0.7.0
